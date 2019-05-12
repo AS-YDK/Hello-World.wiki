@@ -8,7 +8,7 @@ Welcome to the Hello-World wiki!
 * 1/4 teaspoon ground ginger
 * 1/4 teaspoon ground nutmeg
 
-#Directions
+# Directions
 1 - In a small bowl, combine the sugars, flour and spices; set aside. In a large bowl, toss apples with lemon juice. Add sugar mixture; toss to coat.
 
 2 - Line a 9-in. pie plate with bottom crust; trim even with edge. Fill with apple mixture; dot with butter. Roll remaining crust to fit top of pie; place over filling. Trim, seal and flute edges. Cut slits in crust.
